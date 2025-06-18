@@ -1,6 +1,6 @@
 # Hi there! 👋  
 
-Welcome to my GitHub profile! I'm **Madhvi**, and I specialize in **backend development**.
+Welcome to my GitHub profile! I'm **Madhavii**, and I specialize in **backend development**.
 
 <!--![Profile Views](https://komarev.com/ghpvc/?username=madhvi-n&color=blue&style=flat-square)-->
 
