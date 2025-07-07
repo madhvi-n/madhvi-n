@@ -10,10 +10,10 @@ Welcome to my GitHub profile! I'm **Madhavii**, and I specialize in **backend de
 Here are some of the technologies and tools I work with:  
 
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,typescript,django,fastapi,mysql,postgres,redis,git,githubactions,docker,kubernetes,ubuntu,debian,aws,gcp&perline=10" />
+    <img src="https://skillicons.dev/icons?i=python,java,typescript,django,fastapi,mysql,postgres,redis,mongodb,dynamodb,git,githubactions,docker,kubernetes,ubuntu,debian,aws,gcp&perline=9" />
 </a>
 
-<!-- Additional tools: go,flutter,ansible, cassandra, dynamodb, mongodb, elasticsearch,github, gitlab, bitbucket, githubactions, gradle, jenkins, kafka, kubernetes, terraform, prometheus, grafana, pytorch, graphql, spring, sklearn, tensorflow -->
+<!-- Additional tools: go,flutter,ansible, cassandra, openshift, elasticsearch,github, gitlab, bitbucket, gradle, jenkins, kafka, kubernetes, terraform, prometheus, grafana, pytorch, graphql, spring, sklearn, tensorflow -->
 
 
 ## 📊 GitHub Stats  
