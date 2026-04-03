@@ -1,8 +1,6 @@
 # Hi there! 👋  
 Welcome to my GitHub profile! I'm **Madhavi**, and I specialize in **Backend Development** and currently exploring **Generative AI**.
 
-![Profile Views](https://komarev.com/ghpvc/?username=madhvi-n&color=blue&style=flat-square)
-
 ## 💻 Tech Stack
 
 ### Languages & Frameworks
