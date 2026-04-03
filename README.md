@@ -20,8 +20,6 @@ Welcome to my GitHub profile! I'm **Madhavi**, and I specialize in **Backend Dev
   <img src="https://skillicons.dev/icons?i=git,githubactions,docker,kubernetes,ubuntu,debian,aws,gcp,terraform,prometheus&perline=10" />
 </a>
 
-![New Relic](https://img.shields.io/badge/New_Relic-Observability-1CE783?style=flat-square&logo=newrelic&logoColor=1CE783&labelColor=1d252c)
-
 ### Generative AI
 ![Claude](https://img.shields.io/badge/Claude-Anthropic-blue?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini-Google-4285F4?style=flat-square&logo=google)
