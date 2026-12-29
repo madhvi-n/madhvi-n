@@ -3,7 +3,7 @@
 
 **Senior Backend Engineer | Python | Cloud | Generative AI**
 
-I'm a Backend Engineer with **7+ years of experience** building robust, scalable, and high-performance backend systems. I enjoy solving complex engineering challenges, designing reliable architectures, and building software that scales.
+I'm a Backend Engineer with **~8 years of experience** building robust, scalable, and high-performance backend systems. I enjoy solving complex engineering challenges, designing reliable architectures, and building software that scales.
 
 I'm also exploring the intersection of **Backend Engineering and Generative AI**, working with LLMs, AI-assisted development workflows, prompt engineering, RAG, and Agentic AI.
 
